@@ -77,27 +77,28 @@ Environment: PC + Windows 11 + Chrome 131 + LeaferJS 2.3.4
 #LeaferJS (click the “#” tag in Zhihu to bind the topic so others can find it easily)
 :::
 
-### 3. Technical Discussion
+### 3. AI Community & Technical Discussions
 
-Welcome to join the [LeaferJS community chat group](https://leaferjs.com/#contact), where you can connect with developers, share experience, and discuss improvements.
+Join our [AI Community](https://www.leaferjs.com/#ai-community) and [Technical Discussion Groups](https://leaferjs.com/#contact) to connect with fellow developers and share experiences.
 
-You will get early update notifications and occasional **community events & rewards**.
+Be the first to receive version update notifications, and don't miss out on occasional **community perks and events**!
 
-::: tip Notice
+::: tip Community Guidelines
 
-Please keep discussions friendly. Avoid political or irrelevant topics. Violations may result in removal from the group.
+Please keep discussions friendly and respectful. Avoid politically sensitive topics or unrelated content. Violators will be removed from the group.
 
-As the community grows, the chat group will no longer provide 1-on-1 support. Please ask questions publicly so more people can benefit.
+<!-- As the community grows, one-on-one technical support will no longer be provided in discussion groups. Please ask questions publicly so that more people can benefit. -->
 
 :::
 
+<!--
 ### Disclaimer
 
 LeaferJS is open source and freely available under the MIT License. Please read the [Disclaimer](./disclaimer.md) before use.
 
 We encourage community members to help one another, share their experience, and contribute to the development of LeaferJS. As our resources are limited, we cannot answer or fix every issue, but we will do our best to participate and maintain the project.
 
-Our primary focus will continue to be on product development and open-source development. We also hope more developers will join us in making LeaferJS stronger and helping the open-source community thrive.
+Our primary focus will continue to be on product development and open-source development. We also hope more developers will join us in making LeaferJS stronger and helping the open-source community thrive. -->
 
 ## Enhance LeaferJS
 

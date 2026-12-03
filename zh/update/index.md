@@ -18,9 +18,9 @@
 
 \- 🌸 [ModelFold Studio](https://www.leafer.pro/product/view/?vid=3v297w63)， 一句话生成可编辑的海报、PPT @刘扬
 
-官方 PxGrow 插件
+<!-- 官方 PxGrow 插件
 
-🌸 \- [Linker Editor 插件](https://www.pxgrow.com/plugin/view/?id=10015) 支持可视化编辑直线、正交折线节点
+🌸 \- [Linker Editor 插件](https://www.pxgrow.com/plugin/view/?id=10015) 支持可视化编辑直线、正交折线节点 -->
 
 #### 🌱 新增
 
