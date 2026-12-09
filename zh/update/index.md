@@ -2,6 +2,62 @@
 
 了解如何 [快速更新版本](../guide/update.md)。
 
+## 2026 / 12 / 08
+
+> v2.3.5
+
+#### 🍇 社区
+
+官网博客
+
+\- 🌸 [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](../blog/2026-12-04.md)
+
+\- 🌸 [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](../blog/2026-12-02.md)
+
+\- 🌸 [LeaferJS × 草诀歌 AI 社区，从 AI 创作到商业化，不再一个人摸索](../blog/2026-11-30.md)
+
+\- 🌸 [【线下分享】一个人创业，我的付费客户是怎么来的？](../blog/2026-11-24.md)
+
+\- 🌸 [让 AI 更懂 LeaferJS：我重新整理了官方 Skills](../blog/2026-11-23-B.md)
+
+产品案例
+
+\- 🌸 [LingCut无限画布](https://www.leafer.pro/product/view/?vid=7CS3z7C4) @小白不白
+
+\- 🌸 [画卷](https://www.leafer.pro/product/view/?vid=7CwPvC86) @o
+
+\- 🌸 [CanvasForge Editor](https://www.leafer.pro/product/view/?vid=CS8CxC9w) @目遇其色
+
+\- 🌸 [FineImage](https://www.leafer.pro/product/view/?vid=zA86zT87) @Max
+
+\- 🌸 [Yugioh Card](https://www.leafer.pro/product/view/?vid=C3zw4SSz) @kooriookami
+
+\- 🌸 [魔幻壁纸](https://www.leafer.pro/product/view/?vid=3z6TvSA3) @格子
+
+AI 工具
+
+\- 🌸 [LeaferJS 动画生成器](https://www.leafer.pro/ai/view/?vid=26A66497) @TransWeb
+
+\- 🌸 [LeaferJS 游戏](https://www.leafer.pro/ai/view/?vid=2Azw847S) @TransWeb
+
+\- 🌸 [LeaferJS 演示文稿](https://www.leafer.pro/ai/view/?vid=39zT3S7P) @TransWeb
+
+\- 🌸 [LeaferJS 海报](https://www.leafer.pro/ai/view/?vid=3wxAw33x) @TransWeb
+
+官方 PxGrow 插件
+
+🌸 \- [Flow Editor 插件](https://www.pxgrow.com/plugin/view/?id=10027) 发布正式版，支持可视化编辑 gap 属性
+
+#### 🪲 修复
+
+\- 矩形居中描边时设置strokeCap会多出一个方块的问题 [#914](https://github.com/leaferjs/leafer-ui/issues/914)
+
+\- 销毁元素后还会触发元素resize事件的问题 [#865](https://github.com/leaferjs/leafer-ui/issues/865)
+
+#### 🌷 感谢反馈
+
+[@dawumusic](https://github.com/dawumusic) [@lanrenbulan](https://github.com/lanrenbulan)
+
 ## 2026 / 11 / 10
 
 > v2.3.4
