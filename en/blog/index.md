@@ -1,34 +1,34 @@
 # Our Blog
 
-### [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](./2026-12-04.md)
+### [LeaferJS: Five Years in the Making, Mature and Stable—Start Creating with WorkBuddy](./2026-12-04.md)
 
-### [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](./2026-12-02.md)
+### [LeaferJS WebGPU Proposal: Real-Time Rendering and Editing of Tens of Millions of Graphics Elements!](./2026-12-02.md)
 
-### [LeaferJS × 草诀歌 AI 社区，从 AI 创作到商业化，不再一个人摸索](./2026-11-30.md)
+### [LeaferJS × Caojuege AI Community: From AI Creation to Commercialization, You Don’t Have to Figure It Out Alone](./2026-11-30.md)
 
-### [【线下分享】一个人创业，我的付费客户是怎么来的？](./2026-11-24.md)
+### [[Meetup Talk] How Did I Find Paying Customers as a Solo Founder?](./2026-11-24.md)
 
-### [LeaferJS 可以做哪些产品？借助 AI，人人皆可创造](./2026-11-23-A.md)
+### [What Can You Build with LeaferJS? With AI, Everyone Can Create](./2026-11-23-A.md)
 
-### [让 AI 更懂 LeaferJS：我重新整理了官方 Skills](./2026-11-23-B.md)
+### [Helping AI Understand LeaferJS Better: I’ve Reorganized the Official Skills](./2026-11-23-B.md)
 
-### [AI 时代为什么选择 LeaferJS？百万级图形流畅交互，让产品拥有更高上限](./2026-11-13-A.md)
+### [Why Choose LeaferJS in the AI Era? Smooth Interaction with Millions of Graphics Elements Gives Your Product More Room to Grow](./2026-11-13-A.md)
 
-### [LeaferJS 有多快？与 HTML、SVG、Fabric.js、Konva.js、PixiJS 的百万级图形性能对比](./2026-11-13-B.md)
+### [How Fast Is LeaferJS? A Million-Element Graphics Performance Comparison with HTML, SVG, Fabric.js, Konva.js, and PixiJS](./2026-11-13-B.md)
 
-### [LeaferJS 功能大全：五年多开源积累，让 AI 图形开发更省 Token](./2026-11-12-A.md)
+### [LeaferJS Feature Guide: Over Five Years of Open Source Development to Help AI Build Graphics Apps with Fewer Tokens](./2026-11-12-A.md)
 
-### [LeaferJS 的不同之处：与 Fabric.js、Konva.js、PixiJS 的功能对比](./2026-11-12-B.md)
+### [What Makes LeaferJS Different: A Feature Comparison with Fabric.js, Konva.js, and PixiJS](./2026-11-12-B.md)
 
-### [LeaferJS 聚焦开拓 AI 视频行业，让 AI 视频创作拥有流畅的无限画布](./2026-11-03.md)
+### [LeaferJS Expands into AI Video: Bringing a Smooth Infinite Canvas to Video Creation](./2026-11-03.md)
 
-### [LeaferJS 的 AI 时代路线图：让每个人都能用 AI 创造自己的专业可视化软件](./2026-11-02.md)
+### [The LeaferJS Roadmap for the AI Era: Empowering Everyone to Build Their Own Professional Visual Software with AI](./2026-11-02.md)
 
-### [推荐大家看部电影《给阿嬷的情书》，差点把我看哭了](./2026-10-18.md)
+### [I Recommend Watching _Letters to Grandma_—It Nearly Made Me Cry](./2026-10-18.md)
 
 ### [LeaferJS Open Source Forest — You’re Welcome to Join!](../forest/welcome.md)
 
-### [我们是如何帮助专业设计工具企业，建立技术能力优势的](./2026-07-02.md)
+### [How We Help Professional Design Tool Companies Build a Technical Edge](./2026-07-02.md)
 
 ### [🚦 The First Intersection Principle](./2026-06-22.md)
 
