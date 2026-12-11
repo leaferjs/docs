@@ -1,5 +1,7 @@
 # Our Blog
 
+### [Inside LeaferJS: How a Professional Graphics Engine Is Designed?](./2026-12-10.md)
+
 ### [LeaferJS: Five Years in the Making, Mature and Stable—Start Creating with WorkBuddy](./2026-12-04.md)
 
 ### [LeaferJS WebGPU Proposal: Real-Time Rendering and Editing of Tens of Millions of Graphics Elements!](./2026-12-02.md)
