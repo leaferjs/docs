@@ -42,6 +42,7 @@ type BlendMode =
   | 'destination-in' // 仅保留现有画布内容和新形状重叠的部分。其他的都是透明的。
   | 'destination-out' // 仅保留现有画布内容和新形状不重叠的部分。
   | 'destination-atop' // 仅保留现有画布内容和新形状重叠的部分。新形状是在现有画布内容的后面绘制的。
+  | 'lighter' // 加法，预乘颜色分量和 alpha 分别相加，上限为 1。
   | 'xor' // 形状在重叠处变为透明，并在其他地方正常绘制。
   | 'copy' // 只显示新图形。
 ```
@@ -95,7 +96,7 @@ type BlendMode =
 
 ### lighten
 
-变亮，两个重叠图形的颜色是通过颜色值相加来确定的。
+变亮。对于不透明像素，`lighten` 逐通道取较大值。例如，同一通道的两个值均为 100 时，`lighten` 得到 100，`lighter` 相加得到 200。
 
 ::: code-group
 <<< @/code/property/blendMode/lighten.ts [Leafer]
