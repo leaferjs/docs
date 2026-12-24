@@ -2,6 +2,40 @@
 
 Learn how to [update quickly](../guide/update.md).
 
+## 2026 / 12 / 23
+
+> v2.3.6
+
+[After five years of development and refinement, LeaferJS is now mature and stable.](https://www.leaferjs.com/ui/blog/2026-12-04.html) Our next focus is on growing adoption and expanding use cases. We welcome everyone to be part of this journey.
+
+#### 🍇 Community
+
+Website Revamp
+
+- 🌸 Redesigned the official website homepage and [GitHub README](https://github.com/leaferjs/leafer-ui), introduced a new mascot, and began preparing for global promotion.
+
+Official Blog
+
+- 🌸 [Inside LeaferJS: How Is a Professional Graphics Engine Designed?](../blog/2026-12-10.md)
+
+- 🌸 [Offline Talk: Five Years of Solo Entrepreneurship, from Open Source to Serving Major Tech Companies — Featured by Phoenix News](../blog/2026-12-15.md)
+
+Product Showcase
+
+- 🌸 [LeaferFX UI Framework](https://www.leafer.pro/product/view/?vid=3v297w6w) @BoardOS
+
+- 🌸 [Native Canvas for AI Video Creation](https://github.com/HuebitJ/mirrorCanvas) @HUEBIT AI
+
+- 🌸 [Online AI Image and Vector Design Studio](https://www.leafer.pro/product/view/?vid=3v297w6w) @陈张
+
+#### 🪲 Bug Fixes
+
+- Fixed the missing 'lighter' type in the IBlendMode definition. [#pull/17](https://github.com/leaferjs/leafer/pull/17)
+
+#### 🌷 Thanks for Your Feedback
+
+[@JinGem](https://github.com/leaferjs/leafer/pull/17)
+
 ## 2026 / 12 / 08
 
 > v2.3.5
@@ -44,9 +78,9 @@ AI Tools
 
 \- 🌸 [LeaferJS Posters](https://www.leafer.pro/ai/view/?vid=3wxAw33x) @TransWeb
 
-Official PxGrow Plugins
+<!-- Official PxGrow Plugins
 
-🌸 \- [Flow Editor plugin](https://www.pxgrow.com/plugin/view/?id=10027) released as stable, with visual editing of the gap property
+🌸 \- [Flow Editor plugin](https://www.pxgrow.com/plugin/view/?id=10027) released as stable, with visual editing of the gap property -->
 
 #### 🪲 Fixes
 

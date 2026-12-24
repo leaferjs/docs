@@ -179,20 +179,6 @@ export const pluginSidebar: DefaultTheme.SidebarItem | any[] = [
             { text: 'box元素', link: '/plugin/in/box/', intro: '' },
             { text: '路径圆角', link: '/plugin/in/corner/' },
             { text: 'position', link: '/plugin/in/position/', intro: 'position 布局，相对父级或指定元素进行方位、四周边缘定位' },
-        ],
-    },
-
-    {
-        text: '🍇 社区插件',
-        items: [
-            { text: '开源森林社区插件', link: 'https://www.leafer.pro/#plugin' },
-            { text: 'PxGrow 解决方案', link: 'https://www.pxgrow.com' },
-        ],
-    },
-
-    {
-        text: '🍍 PxGrow 已开源插件',
-        items: [
             { text: 'Box 滚动条', link: '/plugin/in/scroller/' },
             { text: '后台运行', link: '/plugin/in/bg-runner/' },
             { text: '连线元素', link: '/plugin/in/linker/' },
@@ -202,6 +188,14 @@ export const pluginSidebar: DefaultTheme.SidebarItem | any[] = [
             { text: '视频元素', link: '/plugin/in/video/' },
             { text: 'GIF动图元素', link: '/plugin/in/film/' },
             { text: '图片滤镜', link: '/plugin/in/image-filter/' },
+        ],
+    },
+
+    {
+        text: '🍇 社区插件',
+        items: [
+            { text: '开源森林社区插件', link: 'https://www.leafer.pro/#plugin' },
+            { text: 'PxGrow SDK', link: 'https://www.pxgrow.com' },
         ],
     },
 

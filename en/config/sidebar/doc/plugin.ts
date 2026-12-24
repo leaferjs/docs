@@ -221,22 +221,6 @@ export const pluginSidebar: DefaultTheme.SidebarItem[] = [
                 text: 'position', link: '/plugin/in/position/'
             },
 
-        ],
-    },
-
-
-
-    {
-        text: '🍇 Community Plugins',
-        items: [
-            { text: 'Open Source Forest  Plugins', link: 'https://www.leafer.pro/#plugin' },
-            { text: 'PxGrow Solutions', link: 'https://www.pxgrow.com' },
-        ],
-    },
-
-    {
-        text: '🍍 PxGrow Open-Sourced Plugins',
-        items: [
             { text: 'Box Scrollbar', link: '/plugin/in/scroller/' },
             { text: 'Background Runner', link: '/plugin/in/bg-runner/' },
             { text: 'Link Elements', link: '/plugin/in/linker/' },
@@ -246,6 +230,17 @@ export const pluginSidebar: DefaultTheme.SidebarItem[] = [
             { text: 'Video Elements', link: '/plugin/in/video/' },
             { text: 'GIF Elements', link: '/plugin/in/film/' },
             { text: 'Image Filters', link: '/plugin/in/image-filter/' },
+
+        ],
+    },
+
+
+
+    {
+        text: '🍇 Community Plugins',
+        items: [
+            { text: 'Open Source Forest  Plugins', link: 'https://www.leafer.pro/#plugin' },
+            { text: 'PxGrow SDK', link: 'https://www.pxgrow.com' },
         ],
     },
 

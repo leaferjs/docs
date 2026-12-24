@@ -2,6 +2,42 @@
 
 了解如何 [快速更新版本](../guide/update.md)。
 
+
+## 2026 / 12 / 23
+
+> v2.3.6
+
+[LeaferJS 五年打磨，已成熟稳定，](https://www.leaferjs.com/ui/blog/2026-12-04.html) 下一阶段将重点发力国内外推广与应用场景拓展，欢迎大家一起参与。
+
+#### 🍇 社区
+
+官网装修
+
+\- 🌸 官网首页、[GitHub 主页](https://github.com/leaferjs/leafer-ui) 重新装修，并设计吉祥物，准备同步推广海外
+
+官网博客
+
+\- 🌸 [LeaferJS 架构揭秘：一款专业图形引擎是如何设计出来的？](../blog/2026-12-10.md)
+
+\- 🌸 [【线下分享】一个人创业五年，从开源到服务大厂 - 凤凰新闻报道](../blog/2026-12-15.md)
+
+产品案例
+
+\- 🌸 [LeaferFX UI 框架](https://www.leafer.pro/product/view/?vid=3v297w6w) @BoardOS
+
+\- 🌸 [AI 视频原生画布](https://github.com/HuebitJ/mirrorCanvas) @HUEBIT AI
+
+\- 🌸 [在线 AI 图像与矢量设计工作室](https://www.leafer.pro/product/view/?vid=3v297w6w) @陈张
+
+#### 🪲 修复
+
+\- IBlendMode 定义缺少 'lighter' 类型的问题 [#pull/17](https://github.com/leaferjs/leafer/pull/17)
+
+#### 🌷 感谢反馈
+
+[@JinGem](https://github.com/leaferjs/leafer/pull/17)
+
+
 ## 2026 / 12 / 08
 
 > v2.3.5
@@ -44,9 +80,9 @@ AI 工具
 
 \- 🌸 [LeaferJS 海报](https://www.leafer.pro/ai/view/?vid=3wxAw33x) @TransWeb
 
-官方 PxGrow 插件
+<!-- 官方 PxGrow 插件
 
-🌸 \- [Flow Editor 插件](https://www.pxgrow.com/plugin/view/?id=10027) 发布正式版，支持可视化编辑 gap 属性
+🌸 \- [Flow Editor 插件](https://www.pxgrow.com/plugin/view/?id=10027) 发布正式版，支持可视化编辑 gap 属性 -->
 
 #### 🪲 修复
 
