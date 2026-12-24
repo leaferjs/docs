@@ -42,6 +42,7 @@ type BlendMode =
   | 'destination-in' // keep only overlapping parts of existing content and new shape
   | 'destination-out' // keep only non-overlapping parts of existing content
   | 'destination-atop' // keep overlapping parts; new shape is drawn behind existing content
+  | 'lighter' // add premultiplied color channels and alpha, clamping each sum to 1
   | 'xor' // overlap becomes transparent, otherwise normal drawing
   | 'copy' // show only the new shape
 ```
@@ -95,7 +96,7 @@ Color burn inverts the bottom layer, divides it by the top layer, then inverts t
 
 ### lighten
 
-Lighten mode keeps the lighter pixel between overlapping layers.
+For opaque pixels, `lighten` takes the larger value in each color channel. If both values are 100, `lighten` gives 100 and `lighter` gives 200.
 
 ::: code-group
 <<< @/code/property/blendMode/lighten.ts [Leafer]
