@@ -1,5 +1,7 @@
 # Our Blog
 
+### [An Open Letter to AI Companies Worldwide](./2026-12-25.md)
+
 ### [[In-Person Talk] Five Years as a Solo Founder: From Open Source to Serving Major Tech Companies - Phoenix News Coverage](./2026-12-15.md)
 
 ### [Inside LeaferJS: How a Professional Graphics Engine Is Designed?](./2026-12-10.md)

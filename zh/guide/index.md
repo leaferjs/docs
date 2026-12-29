@@ -1,24 +1,24 @@
 # 概览
 
-LeaferJS 是一款革新、好用的 Canvas 引擎，轻松实现图形交互与编辑。适用于AI 无限画布、AI 设计工具、图形编辑、小游戏、互动应用、工业可视化、生成图片与短视频等场景。
+LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
+
+[LeaferJS 五年打磨，已成熟稳定，](../blog/2026-12-04.md) 下一阶段将重点发力推广与应用场景拓展，欢迎大家参与。
 
 [![leaferjs](/svg/leaferjs.svg?d=013007)](/guide/index.md#使命与愿景)
 
-提供了丰富的 UI 绘图元素，和开箱即用的功能，如视窗控制、自动布局、图形编辑、SVG 导出等，方便与 PS、 Figma、Sketch 等产品进行对接。并为跨平台开发提供了统一的交互事件，如拖拽、旋转、缩放手势等。
+**免费开源可商用 · 5 年+ 持续研发 · 数十万开发者使用 · 百万级图形交互**
 
-📗 [图文并茂、由浅入深的了解 LeaferJS](../blog/2024-07-09.md)
+[中文](/examples/1.html)
 
-📙 [全新动画、状态、过渡、游戏功能](../blog/2024-09-20.md)
-
-如果你觉得不错，请帮我们点个 [Star](https://github.com/leaferjs/leafer-ui) 🌟 ，让这个库被更多的人看见 ✨ ✨ ✨
+如果你喜欢 LeaferJS，请为我们点亮一颗 [Star](https://github.com/leaferjs/leafer-ui) 🌟 ，让更多开发者发现我们 ✨ 
 
 <div style="display:flex; gap: 12px">
-<!-- <a href="https://gitee.com/leaferjs/leafer-ui" aria-label="gitee"  target="_blank" rel="noopener" >
-    <img width="98"  titel="gitee" src="https://www.leaferjs.com/svg/gitee-stars.svg" />
-</a> -->
-<a target="_blank" href="https://github.com/leaferjs/leafer-ui">
-  <img width="120" title="github" src="https://www.leaferjs.com/svg/github-stars.svg?d=0912" />
-</a>
+  <!-- <a href="https://gitee.com/leaferjs/leafer-ui" aria-label="gitee"  target="_blank" rel="noopener" >
+      <img width="98"  titel="gitee" src="https://www.leaferjs.com/svg/gitee-stars.svg" />
+  </a> -->
+  <a target="_blank" href="https://github.com/leaferjs/leafer-ui">
+    <img width="120" title="github" src="https://www.leaferjs.com/svg/github-stars.svg?d=0912" />
+  </a>
 </div>
 
 ## 快速入门
@@ -37,9 +37,19 @@ LeaferJS 是一款革新、好用的 Canvas 引擎，轻松实现图形交互与
 
 也可直接安装 [leafer](./install/leafer/start.md) 全量包, 会自动安装 `leafer-ui` 包和 `@leafer-in/*` 所有插件包。
 
+## 借助 AI，人人皆可创造
+
+LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑能力，让 AI 能够轻松创建、理解和编辑图形应用。
+
+无论你是专业开发者，还是不懂编程的创作者，都可以借助 AI 与 LeaferJS，将自己的创意变成真正可用的产品。
+
+[AI 开发指南](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+
 ## 社区提问指南
 
-[常见问题](./problem/) ｜ [社区问答](https://www.zhihu.com/topic/736459154/unanswered) ｜ [提交 issue](https://github.com/leaferjs/leafer-ui/issues)
+[常见问题](./problem/) ｜  [提交 issue](https://github.com/leaferjs/leafer-ui/issues)
+
+ <!-- [社区问答](https://www.zhihu.com/topic/736459154/unanswered) ｜ -->
 
 简单问题可通过右下角的 AI 气泡对话框进行询问～
 
@@ -63,6 +73,7 @@ LeaferJS 试行 [4 天工作制](https://www.leaferjs.com/ui/blog/2025-02-06.htm
 复现步骤：请提供详细的复现逻辑及可直接运行的代码，将大幅提升问题解决效率。
 :::
 
+<!-- 
 ### 二. 求助使用问题？
 
 [前往知乎](https://www.zhihu.com/topic/736459154/unanswered) 创建一个问题并绑定话题 [#LeaferJS](https://www.zhihu.com/topic/736459154/unanswered)。
@@ -75,21 +86,21 @@ LeaferJS 试行 [4 天工作制](https://www.leaferjs.com/ui/blog/2025-02-06.htm
 环境：电脑 + window 11 + chrome 131 + leaferjs 2.3.6
 
 #LeaferJS （点击知乎提问框底部的 # 号绑定话题，大家就都能通过 [社区问答](https://www.zhihu.com/topic/736459154/unanswered) 看见问题）
-:::
+::: -->
 
-### 三、AI 社区 与 技术交流
+### 二. AI 社区 与 技术交流
 
 欢迎加入 [AI 社区](https://www.leaferjs.com/#ai-community) 与 [技术交流群](https://leaferjs.com/#contact)，与社区开发者交流、分享经验。
 
 第一时间获取版本更新通知，偶尔还有 **福利活动**，不容错过！
 
-::: tip 注意事项
+<!-- ::: tip 注意事项
 
 请保持友善交流，避免政治敏感话题或无关内容，违规者将被移出群聊。
 
-<!-- 随着社区发展，技术交流群不再进行一对一解答问题，请公开求助，让更多人受益。 -->
+随着社区发展，技术交流群不再进行一对一解答问题，请公开求助，让更多人受益。
 
-:::
+::: -->
 
 <!-- ### 免责声明
 
@@ -99,7 +110,12 @@ LeaferJS 采用 MIT 协议，免费开源，使用前请阅读 [免责声明](./
 
 我们的主要精力将持续投入在产品开发与开源建设上，也希望更多开发者参与进来，让 LeaferJS 变得更强大，让开源社区更加繁荣。 -->
 
-## 增强 LeaferJS
+## 开放生态
+
+
+我们期待更多开发者参与 LeaferJS 的生态建设，一起创造有价值的开源技术与创新产品。
+
+### 增强 LeaferJS
 
 我们期待社区里出现这些开源技术:
 
@@ -113,7 +129,7 @@ LeaferJS 采用 MIT 协议，免费开源，使用前请阅读 [免责声明](./
 
 让你的创意能够以更快的速度构建成产品。
 
-## 扩展周边
+### 扩展周边
 
 我们还期待出现这样的开源技术:
 
@@ -153,7 +169,7 @@ LeaferJS 不仅致力打造前沿的 2D 和未来的 3D 引擎技术，更希望
 
 通过不断革新的图形渲染技术、配套支持， 吸引更多的开发者加入使用，建立起一个开放的生态环境，沟通有无，互相从中受益，推动行业的快速发展。
 
-让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化生产力工具，推动下一代本地优先的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，并激发更多创意技术和应用。
+让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化生产力工具，推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，**让每个人都能借助 AI，创造出符合自身需求的工具。**
 
 这是一段漫长而又充满乐趣的旅程，我们正在年复一年、坚定地向这个目标持续前进。
 
@@ -169,4 +185,4 @@ LeaferJS 不仅致力打造前沿的 2D 和未来的 3D 引擎技术，更希望
 
 我们知道成功并非一蹴而就，所以我们接纳路途中的失败、偶尔的躺平，只要拥有坚韧的气质和永不放弃的精神，从失败中吸取教训，不断成长，积累一个个小小的胜利，就一定会抵达目的地。
 
-希望我们能一起创办出 **一家新型互联网企业和社区，** 如果你喜欢这样的文化，欢迎了解 [开源森林](../forest/welcome.md)，可以按照你自己的节奏逐步参与进来。
+希望我们能一起创办出一家新型互联网企业和社区， 如果你喜欢这样的文化，欢迎了解 [开源森林](../forest/welcome.md)，可以按照你自己的节奏逐步参与进来。

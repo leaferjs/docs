@@ -1,170 +1,192 @@
 # Overview
 
-LeaferJS is an innovative and easy-to-use Canvas engine that enables effortless graphic interaction and editing. It is suitable for AI infinite canvas, AI design tools, graphic editing, mini games, interactive applications, industrial visualization, and image/video generation scenarios.
+LeaferJS (Leafer for short) is a free, open-source, high-performance, and easy-to-use Canvas engine that lets you create a million graphical objects in an instant and easily build interactive, editable graphics applications. It's ideal for AI-powered infinite canvases, AI design tools, AI video creation (short dramas and animated comics), graphics editors, casual games, interactive applications, industrial visualization, and more.
 
-[![leaferjs](/svg/leaferjs-en.svg?d=013007)](/guide/index.md#mission-and-vision)
+[After five years of development, LeaferJS is now mature and stable.](../blog/2026-12-04.md) Our next phase will focus on reaching more developers and expanding real-world use cases. Everyone is welcome to join us!
 
-It provides a rich set of UI drawing elements and out-of-the-box features such as viewport control, automatic layout, graphic editing, and SVG export. This makes it easy to integrate with products like PS, Figma, and Sketch. It also offers unified cross-platform interaction events, including drag, rotation, and zoom gestures.
+[![LeaferJS](/svg/leaferjs-en.svg?d=013007)](/guide/index.md#mission-and-vision)
 
-📗 [A visual, step-by-step introduction to LeaferJS](../blog/2024-07-09.md)
+**Free & Open Source for Commercial Use · 5+ Years of R&D · Hundreds of Thousands of Developers · 1M Interactive Objects**
 
-📙 [New animation, state, transition, and game features](../blog/2024-09-20.md)
-
-If you find it useful, please give us a [Star](https://github.com/leaferjs/leafer-ui) 🌟 and help more people discover this library ✨ ✨ ✨
+If you like LeaferJS, give us a [Star](https://github.com/leaferjs/leafer-ui) 🌟 and help more developers discover us ✨
 
 <div style="display:flex; gap: 12px">
-<!-- <a href="https://gitee.com/leaferjs/leafer-ui" aria-label="gitee"  target="_blank" rel="noopener" >
-    <img width="98"  titel="gitee" src="https://www.leaferjs.com/svg/gitee-stars.svg" />
-</a> -->
-<a target="_blank" href="https://github.com/leaferjs/leafer-ui">
-  <img width="120" title="github" src="https://www.leaferjs.com/svg/github-stars.svg?d=0912" />
-</a>
+  <!-- <a href="https://gitee.com/leaferjs/leafer-ui" aria-label="gitee" target="_blank" rel="noopener">
+      <img width="98" title="gitee" src="https://www.leaferjs.com/svg/gitee-stars.svg" />
+  </a> -->
+  <a target="_blank" href="https://github.com/leaferjs/leafer-ui">
+    <img width="120" title="GitHub" src="https://www.leaferjs.com/svg/github-stars.svg?d=0912" />
+  </a>
 </div>
 
-## Quick Start
+## Getting Started
 
-**[1. Set up the online Playground environment](./runtime.md)**
+**[1. Set Up the Online Playground](./runtime.md)**
 
-Used to run and experiment with the following example code.
+Use the Playground to run and experiment with the code examples in the following tutorials.
 
-**[2. Learn the LeaferJS quick start tutorial](./basic/leafer.md)**
+**[2. Follow the LeaferJS Getting Started Tutorial](./basic/leafer.md)**
 
-Follow the official tutorial step by step (with navigation buttons at the bottom of the docs) to learn from basics to advanced topics, and practice each example code.
+Follow the tutorials step by step, progressing from the basics to more advanced topics. Run, modify, and debug each code example as you go. Use the navigation button at the bottom of each page to continue to the next step.
 
 ## Quick Installation
 
-🚀 To start using in your project immediately, install [leafer-ui](./install/ui/start.md) (70KB min+gzip, zero dependencies) and begin your journey.
+🚀 Ready to use LeaferJS in your project? Install [leafer-ui](./install/ui/start.md) (70 KB minified + gzipped, zero dependencies) and start exploring!
 
-You can also install the full package [leafer](./install/leafer/start.md), which will automatically include `leafer-ui` and all `@leafer-in/*` plugins.
+You can also install the full [leafer](./install/leafer/start.md) package, which automatically installs `leafer-ui` and all `@leafer-in/*` plugins.
 
-## Community & Support
+## With AI, Everyone Can Create
 
-[FAQ](./problem/) ｜ [Community Q&A](https://www.zhihu.com/topic/736459154/unanswered) ｜ [Submit Issue](https://github.com/leaferjs/leafer-ui/issues)
+LeaferJS's intuitive API, structured graphics data, and comprehensive editing capabilities make it easy for AI to create, understand, and edit graphics applications.
 
-For simple questions, you can also use the AI chat bubble in the bottom-right corner.
+Whether you're a professional developer or a creator with no coding experience, you can use AI and LeaferJS to turn your ideas into fully functional products.
 
-### ⏰ 4-Day Work Week
+[AI Development Guide](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
-LeaferJS runs a [4-day work week](https://www.leaferjs.com/ui/blog/2025-02-06.html) (Monday, Tuesday, Thursday, Friday)!
+## Getting Help from the Community
 
-We believe that energy and perspective drive creativity and innovation, so we value rest, learning, and exploration.
+[FAQ](./problem/) | [Submit an Issue](https://github.com/leaferjs/leafer-ui/issues)
 
-⚠️ We do not handle work on rest days (Wednesday, Saturday, Sunday, and public holidays). Thank you for your understanding and support!
+<!-- [Community Q&A](https://www.zhihu.com/topic/736459154/unanswered) | -->
 
-### 1. Bug Reports & Suggestions
+For quick questions, feel free to use the AI chat bubble in the bottom-right corner.
 
-Found a bug or have a suggestion? Please submit an [issue on GitHub](https://github.com/leaferjs/leafer-ui). Your contribution helps make LeaferJS stronger!
+### ⏰ Four-Day Workweek
 
-::: tip Issue Template
-**【Bug/Suggestion】xxxxxxxxxxx title xxxxxxxxxxxxxx**
+LeaferJS is experimenting with a [four-day workweek](https://www.leaferjs.com/ui/blog/2025-02-06.html) (Monday, Tuesday, Thursday, and Friday)!
 
-Environment: PC + Windows 11 + Chrome 131 + LeaferJS 2.3.6
+We believe that having plenty of energy and a broad perspective fosters inspiration and innovation. That's why we value rest, learning, and exploring the world.
 
-Steps to reproduce: Please provide detailed reproduction steps and runnable code. This greatly improves debugging efficiency.
-:::
+⚠️ We do not handle work-related matters on our days off (Wednesdays, Saturdays, Sundays, and public holidays). Thank you for your understanding and support!
 
-### 2. Need Help?
+### 1. Reporting Bugs and Sharing Suggestions
 
-Go to [Zhihu](https://www.zhihu.com/topic/736459154/unanswered) and create a question with the topic tag [#LeaferJS](https://www.zhihu.com/topic/736459154/unanswered).
-
-To ensure knowledge sharing and avoid duplicated effort, please keep questions public and share the link in community groups if needed.
+Found a bug or have an idea for improvement? Feel free to [open an issue](https://github.com/leaferjs/leafer-ui/issues) on GitHub. Your contributions help make LeaferJS even better!
 
 ::: tip Issue Template
-**【LeaferJS】xxxxxxxxxxx title xxxxxxxxxxxxxx** (must include “LeaferJS” keyword)
 
-Environment: PC + Windows 11 + Chrome 131 + LeaferJS 2.3.6
+**[Bug/Suggestion] Your issue title**
 
-#LeaferJS (click the “#” tag in Zhihu to bind the topic so others can find it easily)
-:::
+Environment: Desktop + Windows 11 + Chrome 131 + LeaferJS 2.3.6
 
-### 3. AI Community & Technical Discussions
-
-Join our [AI Community](https://www.leaferjs.com/#ai-community) and [Technical Discussion Groups](https://leaferjs.com/#contact) to connect with fellow developers and share experiences.
-
-Be the first to receive version update notifications, and don't miss out on occasional **community perks and events**!
-
-::: tip Community Guidelines
-
-Please keep discussions friendly and respectful. Avoid politically sensitive topics or unrelated content. Violators will be removed from the group.
-
-<!-- As the community grows, one-on-one technical support will no longer be provided in discussion groups. Please ask questions publicly so that more people can benefit. -->
+Steps to reproduce: Please provide detailed reproduction steps and a runnable code example. This will help us resolve the issue much faster.
 
 :::
 
 <!--
-### Disclaimer
+### 2. Need Help Using LeaferJS?
 
-LeaferJS is open source and freely available under the MIT License. Please read the [Disclaimer](./disclaimer.md) before use.
+[Ask a question on Zhihu](https://www.zhihu.com/topic/736459154/unanswered) and tag it with [#LeaferJS](https://www.zhihu.com/topic/736459154/unanswered).
 
-We encourage community members to help one another, share their experience, and contribute to the development of LeaferJS. As our resources are limited, we cannot answer or fix every issue, but we will do our best to participate and maintain the project.
+Please ask your questions publicly so that we can preserve the discussion, avoid duplicating efforts, and build a shared knowledge base. You can also share the link in our community groups.
 
-Our primary focus will continue to be on product development and open-source development. We also hope more developers will join us in making LeaferJS stronger and helping the open-source community thrive. -->
+::: tip Question Template
 
-## Enhance LeaferJS
+**[LeaferJS] Your question title** (must include the keyword LeaferJS)
 
-We hope to see more open-source projects built around LeaferJS:
+Environment: Desktop + Windows 11 + Chrome 131 + LeaferJS 2.3.6
+
+#LeaferJS (Click the # icon at the bottom of the Zhihu question editor to add the topic so everyone can find your question in [Community Q&A](https://www.zhihu.com/topic/736459154/unanswered).)
+
+:::
+-->
+
+### 2. AI Community and Developer Discussions
+
+Join our [AI Community](https://www.leaferjs.com/#ai-community) and [Developer Groups](https://leaferjs.com/#contact) to connect with fellow developers and share your experiences.
+
+Be the first to hear about new releases and enjoy occasional **community perks and giveaways**!
+
+<!-- ::: tip Community Guidelines
+
+Please be respectful and avoid politically sensitive or unrelated topics. Members who violate these guidelines will be removed from the group.
+
+As our community grows, our developer groups no longer provide one-on-one support. Please ask questions publicly so that more people can benefit.
+
+::: -->
+
+<!-- ### Disclaimer
+
+LeaferJS is free and open source under the MIT License. Please read our [Disclaimer](./disclaimer.md) before using it.
+
+We encourage community members to help one another, share their experiences, and contribute to LeaferJS. While our limited resources mean we cannot answer every question or fix every issue, we will do our best to stay involved and maintain the project.
+
+We will continue to focus our efforts on product development and open-source development. We also hope more developers will join us in making LeaferJS even better and helping our open-source community thrive. -->
+
+## Open Ecosystem
+
+We welcome more developers to help grow the LeaferJS ecosystem and create valuable open-source technologies and innovative products together.
+
+### Extending LeaferJS
+
+We'd love to see the community develop open-source projects such as:
 
 - AI integrations
-- Graphic editing libraries
-- Rich text editors
-- Animation and effects libraries
-- Vue / React components
-- UI frameworks
-- Anything you can imagine...
+- Graphics editing libraries
+- Rich text editing libraries
+- Animation and visual effects libraries
+- Vue and React components
+- UI frameworks of all kinds
+- Anything else you can imagine...
 
-Turn your ideas into products faster.
+All of these can help you turn your ideas into products faster.
 
-## Ecosystem Extensions
+### Beyond the Engine
 
-We also hope to see innovations in the ecosystem:
+We'd also love to see open-source technologies such as:
 
-- Real-time collaborative storage formats capable of handling millions of graphics with version control, fast loading, and local-first design.
-- High-performance real-time transmission systems for large-scale graphical data, with low bandwidth usage and high stability.
+- A file format that supports real-time, collaborative reading and writing of a single file containing a million graphical objects.
 
-These will help ensure smooth workflows across the entire graphics pipeline.
+  It should be local-first, compact, fast, and support version control and rapid duplication.
+
+- A communication system that enables multiple users to exchange large volumes of graphics data in real time.
+
+  It should be local-first, minimize data transfer, and deliver fast, reliable communication.
+
+Our goal is to ensure that every part of the graphics pipeline, from upstream to downstream, runs smoothly even when handling massive amounts of graphics data.
 
 ## Development Philosophy
 
-Do the right things in a simple and correct way.
+Do the right things in simple, effective ways.
 
-Under the premise of general usability and maintainability, pursue extreme performance, minimal memory usage, and a small code footprint.
+While meeting common needs and keeping the codebase maintainable, we strive for exceptional performance, minimal memory usage, and as little code as possible.
 
-#### 🥥 Finding the Right Seed
+#### 🥥 Finding a Good Seed
 
-Focus on problems that the ecosystem truly needs but are still unsolved, especially those you are skilled at and passionate about.
+Find something the ecosystem needs, something that addresses an unmet user need, and something you're both good at and passionate about.
 
-#### 🌱 Let the Seed Grow
+#### 🌱 Helping the Seed Sprout, Take Root, and Grow
 
-Continuously solve real user problems, innovate, and prioritize shipping first, then refining.
+Start with what users need today. Find creative ways to solve their problems. Get it done first, then make it better.
 
 #### 🌴 Sunlight, Rain, and Time
 
-Sustainable growth comes from simple principles: consistency and patience. Time will do the rest.
+The key ingredients for lasting growth are often simple. Identify them, stay consistent day after day, and time will give you the answer.
 
-## Mission & Vision
+## Mission and Vision
 
-LeaferJS is not only committed to building cutting-edge 2D and future 3D engine technology, but also aims to create a modern, open UI graphics standard that is expressive, AI-friendly, and human-readable.
+LeaferJS is dedicated to advancing 2D graphics engine technology and exploring the future of 3D engines. Our broader ambition is to create a simple, open, modern standard for UI drawing that is highly expressive, easy for AI to understand, and intuitive for people to work with visually, while providing a lightweight, high-performance, cross-platform runtime for building digital products.
 
-It enables software systems to communicate, collaborate, and share graphical data, making digital product development faster and simpler.
+We want different software applications to communicate, collaborate, and share graphics data, making digital product development faster and easier.
 
-Through continuous innovation in rendering technology and tooling, we aim to build an open ecosystem where developers can benefit from each other and accelerate industry progress.
+By continuously advancing graphics rendering technologies and their supporting tools, we aim to bring more developers together and build an open ecosystem where everyone can share knowledge, benefit from one another, and drive the industry forward.
 
-We empower developers to build next-generation AI-era tools for web, applications, design, canvas, games, and animation—such as the next Figma, Miro, Notion, Unity, Adobe, Canva, Webflow, and more.
+We want to empower developers to quickly build websites, applications, design tools, canvases, games, animations, and other visual productivity tools for the AI era. We hope to inspire the next generation of more personalized products like Figma, Miro, Notion, Unity, Adobe, Canva, and Webflow, spark new creative technologies and applications, and **enable everyone to use AI to create tools tailored to their own needs.**
 
-This is a long journey, and we are steadily moving toward it year after year.
+It's a long and rewarding journey, and year after year, we continue to move steadily toward this goal.
 
-## Culture
+## A Culture of Excellence
 
-We aim to build a community culture that values:
+Over time, we hope to build a team and community that embrace these values:
 
-**Sincerity, resilience, excellence, passion for life, uniqueness, listening, mutual support, prioritization, fearlessness, and results orientation**
+**Be genuine and resilient. Pursue excellence. Enjoy life. Dare to be different. Listen. Help one another. Know what to prioritize and what to let go of. Embrace failure. Focus on results.**
 
-We believe that when people are physically and mentally strong and curious about the world, creativity naturally emerges. We encourage people to pursue excellence while also enjoying life—fitness, food, travel, photography, music, writing, painting, dance, games, and more.
+We believe that when people are healthy in body and mind and endlessly curious about the world, they have an inexhaustible source of energy and creativity.
 
-We may even form bands, exhibitions, or reading clubs.
+That's why we encourage both the pursuit of excellence and a love of life. Perhaps we'll get to know one another through our shared passions for fitness, food, travel, photography, music, writing, painting, dancing, gaming, and more. Maybe one day we'll even have our own band, art exhibitions, and book clubs...
 
-We aim to climb peaks that others have never reached, while focusing our energy on the most meaningful and valuable problems.
+Together, we want to climb peaks no one has reached before. At the same time, we recognize our limits and focus our talents and ingenuity on what we're most passionate about and what brings the greatest value to our users. That's where we hope to create something no one has ever created before.
 
-We understand success is not instant. Failures are part of the journey. As long as we stay resilient and keep improving step by step, we will eventually reach our destination.
+We know that success doesn't happen overnight. We embrace the setbacks along the way and allow ourselves to take it easy once in a while. With resilience and the determination to never give up, we can learn from failure, keep growing, and build on one small victory after another until we reach our destination.
 
-We hope to build a **new type of internet company and community** together. If you resonate with this culture, welcome to read the [Open Source Forest](../forest/welcome.md) and join us at your own pace.
+We hope to build a new kind of internet company and community together. If these values resonate with you, we invite you to explore [Open Source Forest](../forest/welcome.md) and get involved at your own pace.
