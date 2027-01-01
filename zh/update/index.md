@@ -2,12 +2,54 @@
 
 了解如何 [快速更新版本](../guide/update.md)。
 
+[LeaferJS 五年打磨，已成熟稳定，](https://www.leaferjs.com/ui/blog/2026-12-04.html) 下一阶段将重点发力国内外推广与应用场景拓展，欢迎大家一起参与。
+
+
+## 2026 / 12 / 31
+
+> v2.4.0
+
+#### 🍇 社区
+
+官方仓库
+
+\- 🌸 [LeaferJS 吉祥物定妆照，欢迎参与二创](https://github.com/leaferjs/deer)
+
+\- [LeaferJS 行业应用文章与示例，计划覆盖 1000 个产品应用场景，提供产品创意与技术选型](https://github.com/leaferjs/leafer-use-cases)
+
+官网博客
+
+\- 🌸 [写给全球大模型公司的一封信](../blog/2026-12-25.md)
+
+产品案例
+
+\- 🌸 [光伏组态编辑器（开源）](https://www.leafer.pro/product/view/?vid=7S7A3368) @kakajun
+
+#### 🌿 优化
+
+\- 🌸 没有编译产物的非核心子包不再发布 npm，已合并类型代码，减少大量子包依赖
+
+\- 🌸 LeaferJS 已成熟，编译产物不再提供 sourcemap 文件，减少编译包体积
+
+**友情提示:** 更新版本后，需退出代码编辑器重进，才会加载 2.4.0 的类型提示
+
+#### 🪲 修复
+
+\-🌸 rgba / hsla 颜色不支持百分比 alpha 的问题
+
+\- fill 从字符串切换到填充数组时偶发报错的问题
+
+\- PathBounds.toTwoPointBounds() 的 Z 命令后接曲线命令未重置起点的问题 
+
+#### 🌷 感谢反馈
+
+[@Nxtspace](https://github.com/leaferjs/leafer-ui/issues/922) [@sky31even](https://github.com/leaferjs/leafer/pull/19) [@trackoor](https://github.com/leaferjs/leafer/issues/16) [@DBrotkatze](https://github.com/leaferjs/leafer-in/pull/24)
+
 
 ## 2026 / 12 / 23
 
 > v2.3.6
 
-[LeaferJS 五年打磨，已成熟稳定，](https://www.leaferjs.com/ui/blog/2026-12-04.html) 下一阶段将重点发力国内外推广与应用场景拓展，欢迎大家一起参与。
 
 #### 🍇 社区
 

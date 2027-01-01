@@ -2,11 +2,53 @@
 
 Learn how to [update quickly](../guide/update.md).
 
+[After five years of development and refinement, LeaferJS is now mature and stable.](https://www.leaferjs.com/ui/blog/2026-12-04.html) Our next focus is on growing adoption and expanding use cases. We welcome everyone to be part of this journey.
+
+
+## 2026 / 12 / 31
+
+> v2.4.0
+
+#### 🍇 Community
+
+Official Repositories
+
+- 🌸 [LeaferJS mascot reference images — join us in creating your own artwork and stories](https://github.com/leaferjs/deer)
+
+- [LeaferJS industry use cases, articles, and examples — aiming to cover 1,000 product scenarios, providing product ideas and technical guidance](https://github.com/leaferjs/leafer-use-cases)
+
+Official Blog
+
+- 🌸 [An Open Letter to AI Model Companies Worldwide](../blog/2026-12-25.md)
+
+Product Showcase
+
+- 🌸 [Photovoltaic SCADA Editor (Open Source)](https://www.leafer.pro/product/view/?vid=7S7A3368) @kakajun
+
+#### 🌿 Optimizations
+
+- 🌸 Non-core subpackages without build artifacts are no longer published to npm. Type definitions have been consolidated, significantly reducing subpackage dependencies.
+
+- 🌸 As LeaferJS has reached maturity, source map files are no longer included in build artifacts, reducing package size.
+
+**Friendly Reminder:** After upgrading, restart your code editor to load the updated type hints in v2.4.0.
+
+#### 🪲 Bug Fixes
+
+-🌸 Fixed an issue where rgba / hsla colors did not support percentage-based alpha values.
+
+- Fixed an occasional error when switching fill from a string to an array of fills.
+
+- Fixed an issue in PathBounds.toTwoPointBounds() where the starting point was not reset when a curve command followed a Z command.
+
+#### 🌷 Thanks for Your Feedback
+
+[@Nxtspace](https://github.com/leaferjs/leafer-ui/issues/922) [@sky31even](https://github.com/leaferjs/leafer/pull/19) [@trackoor](https://github.com/leaferjs/leafer/issues/16) [@DBrotkatze](https://github.com/leaferjs/leafer-in/pull/24)
+
 ## 2026 / 12 / 23
 
 > v2.3.6
 
-[After five years of development and refinement, LeaferJS is now mature and stable.](https://www.leaferjs.com/ui/blog/2026-12-04.html) Our next focus is on growing adoption and expanding use cases. We welcome everyone to be part of this journey.
 
 #### 🍇 Community
 

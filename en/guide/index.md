@@ -67,7 +67,7 @@ Found a bug or have an idea for improvement? Feel free to [open an issue](https:
 
 **[Bug/Suggestion] Your issue title**
 
-Environment: Desktop + Windows 11 + Chrome 131 + LeaferJS 2.3.6
+Environment: Desktop + Windows 11 + Chrome 131 + LeaferJS 2.4.0
 
 Steps to reproduce: Please provide detailed reproduction steps and a runnable code example. This will help us resolve the issue much faster.
 
@@ -84,7 +84,7 @@ Please ask your questions publicly so that we can preserve the discussion, avoid
 
 **[LeaferJS] Your question title** (must include the keyword LeaferJS)
 
-Environment: Desktop + Windows 11 + Chrome 131 + LeaferJS 2.3.6
+Environment: Desktop + Windows 11 + Chrome 131 + LeaferJS 2.4.0
 
 #LeaferJS (Click the # icon at the bottom of the Zhihu question editor to add the topic so everyone can find your question in [Community Q&A](https://www.zhihu.com/topic/736459154/unanswered).)
 

@@ -42,9 +42,9 @@ bun add @leafer-draw/miniapp
 
 ```sh
 
-https://unpkg.com/@leafer-draw/miniapp@2.3.6/dist/miniapp.module.js
+https://unpkg.com/@leafer-draw/miniapp@2.4.0/dist/miniapp.module.js
 
-https://unpkg.com/@leafer-draw/miniapp@2.3.6/dist/miniapp.module.min.js
+https://unpkg.com/@leafer-draw/miniapp@2.4.0/dist/miniapp.module.min.js
 
 
 ```
